@@ -69,15 +69,10 @@
     transform: none;
   }
 
-  .brand__mark {
+  .brand__logo {
     width: var(--responsive-brand-mark);
     height: var(--responsive-brand-mark);
-    margin-right: 10px;
-    font-size: 12px;
-  }
-
-  .brand__name {
-    font-size: var(--responsive-brand-name);
+    object-fit: contain;
   }
 
   .showcase__edition--mobile,

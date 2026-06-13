@@ -1243,8 +1243,11 @@ function TajineShowcase() {
 
       <header className="showcase__header">
         <a className="brand" href="/" aria-label="SM Tajine home">
-          <span className="brand__mark">SM</span>
-          <span className="brand__name">Tajine</span>
+          <img
+            className="brand__logo"
+            src="/images/logo/sm-logo.png"
+            alt="SM Tajine logo"
+          />
         </a>
         <p className="showcase__edition showcase__edition--mobile">
           Crafted in Morocco / Collection 01

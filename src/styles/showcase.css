@@ -109,24 +109,11 @@
   text-decoration: none;
 }
 
-.brand__mark {
-  display: grid;
-  width: 40px;
-  height: 40px;
-  margin-right: 12px;
-  place-items: center;
-  border: 1px solid color-mix(in srgb, var(--theme-accent) 65%, white);
-  border-radius: 50%;
-  font-family: 'Italiana', Georgia, serif;
-  font-size: 14px;
-  letter-spacing: 0.05em;
-  transition: border-color 500ms ease;
-}
-
-.brand__name {
-  font-family: 'Italiana', Georgia, serif;
-  font-size: 22px;
-  letter-spacing: 0.04em;
+.brand__logo {
+  display: block;
+  width: 52px;
+  height: 52px;
+  object-fit: contain;
 }
 
 .showcase__edition,
@@ -1023,7 +1010,6 @@
 @media (prefers-reduced-motion: reduce) {
   .showcase,
   .showcase__geometry,
-  .brand__mark,
   .product-visual__halo,
   .showcase__scene-transition,
   .tajine-placeholder__handle,
