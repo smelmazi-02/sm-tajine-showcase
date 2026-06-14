@@ -92,7 +92,7 @@
     height: 40px;
     min-width: 0;
     padding: 0 8px 0 12px;
-    border: 1px solid rgba(255, 255, 255, 0.16);
+    border: 1px solid rgba(255, 255, 255, 0.2);
     border-radius: 999px;
     background: rgba(255, 255, 255, 0.075);
     box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.08);
@@ -255,10 +255,10 @@
     padding: 0;
     overflow: visible;
     place-items: center;
-    border: 1px solid rgba(255, 255, 255, 0.16);
+    border: 1px solid rgba(255, 255, 255, 0.2);
     border-radius: 50%;
-    background: rgba(255, 255, 255, 0.065);
-    color: rgba(255, 250, 240, 0.68);
+    background: rgba(255, 255, 255, 0.075);
+    color: rgba(255, 250, 240, 0.76);
     box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.08);
     pointer-events: auto;
     backdrop-filter: blur(14px);
@@ -316,7 +316,7 @@
     max-width: var(--responsive-description-width);
     margin: var(--responsive-title-description-gap) 0 0;
     overflow: hidden;
-    color: rgba(244, 239, 228, 0.62);
+    color: rgba(244, 239, 228, 0.68);
     font-size: var(--responsive-description-size);
     line-height: 1.55;
     text-align: center;
@@ -497,7 +497,7 @@
   .showcase {
     --responsive-top: clamp(16px, 2.4svh, 20px);
     --responsive-header-height: 40px;
-    --responsive-brand-mark: 36px;
+    --responsive-brand-mark: 34px;
     --responsive-brand-name: 20px;
     --responsive-product-zone: clamp(320px, 44svh, 420px);
     --responsive-image-canvas: clamp(390px, 112vw, 490px);
@@ -536,7 +536,7 @@
     --responsive-inline: clamp(28px, 5vw, 48px);
     --responsive-bottom: max(24px, env(safe-area-inset-bottom));
     --responsive-header-height: 44px;
-    --responsive-brand-mark: 40px;
+    --responsive-brand-mark: 38px;
     --responsive-brand-name: 22px;
     --responsive-product-zone: clamp(390px, 47svh, 560px);
     --responsive-image-canvas: clamp(520px, 78vw, 720px);
